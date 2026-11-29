@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Penjaga Alam",
+  "description": "Multimedia Pembelajaran Interaktif 3D berbasis WebGL untuk siswa SMP Kelas VII materi Besaran dan Satuan dengan KKM 75.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
